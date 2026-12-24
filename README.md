@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Marayco/GTA6-Director"><picture><source media="(prefers-color-scheme: dark)" srcset="names/gta6-director-dark.svg"><img src="names/gta6-director-light.svg" alt="GTA6 Director"></picture></a><a href="https://github.com/Marayco/BF6-Director"><picture><source media="(prefers-color-scheme: dark)" srcset="names/bf6-director-dark.svg"><img src="names/bf6-director-light.svg" alt="BF6 Director"></picture></a>
+  <a href="https://github.com/Marayco/GTA6-Director"><picture><source media="(prefers-color-scheme: dark)" srcset="links/gta6-dark.svg"><img src="links/gta6-light.svg" alt="GTA6 Director"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="links/middle-dark.svg"><img src="links/middle-light.svg" alt="·"></picture><a href="https://github.com/Marayco/BF6-Director"><picture><source media="(prefers-color-scheme: dark)" srcset="links/bf6-dark.svg"><img src="links/bf6-light.svg" alt="BF6 Director"></picture></a>
 </p>
